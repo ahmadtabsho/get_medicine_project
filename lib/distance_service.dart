@@ -21,7 +21,7 @@ Future<int> getDistance(String firstLocation, String secondLocation) async {
 
 Future<List<double>?> getCoordinates(String address) async {
   final encodedAddress = Uri.encodeComponent(address);
-  const apiKey = "5b3ce3597851110001cf62481bf4aa67caa64a0a899873e99b2d2dc0";
+  const apiKey = String.fromEnvironment('ORS_API_KEY');
   final url =
       "https://api.openrouteservice.org/geocode/search?api_key=$apiKey&text=$encodedAddress";
 
@@ -50,7 +50,7 @@ Future<double> calculateDistance(
   final secondLatitude = secondCoordinates[0];
   final secondLongitude = secondCoordinates[1];
 
-  const apiKey = "5b3ce3597851110001cf62481bf4aa67caa64a0a899873e99b2d2dc0";
+  const apiKey = String.fromEnvironment('ORS_API_KEY');
   final url =
       "https://api.openrouteservice.org/v2/directions/driving-car?api_key=$apiKey&start=$firstLongitude,$firstLatitude&end=$secondLongitude,$secondLatitude";
 

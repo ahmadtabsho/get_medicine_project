@@ -27,10 +27,10 @@ This approach improves coordination and response during critical situations wher
 
 ```bash
 flutter pub get
-flutter run
+flutter run --dart-define=ORS_API_KEY=YOUR_OPENROUTESERVICE_KEY
 ```
 
-The project was built with Dart 2.19. To use your own backend, create a Firebase project and run `flutterfire configure`, and set your own OpenRouteService key in `lib/distance_service.dart`.
+The project was built with Dart 2.19. To use your own backend, create a Firebase project and run `flutterfire configure`.
 
 ## Presentation
 
